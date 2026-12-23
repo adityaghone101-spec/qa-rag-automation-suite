@@ -1,0 +1,54 @@
+{
+  "jiraKey": "SCRUM-9",
+  "storySummary": "[Person B] Write and execute negative functional test cases",
+  "testCases": [
+    {
+      "tcId": "TC-SCRUM-9-01",
+      "jiraKey": "SCRUM-9",
+      "title": "Verify: Verify the error message for each case. Record Actual Result and Status, with screenshots ",
+      "category": "Positive",
+      "priority": "P2",
+      "testType": "Security",
+      "tags": "@smoke @regression",
+      "preconditions": "System is running; test user and required data for SCRUM-9 are ready.",
+      "steps": "1. Navigate/invoke flow for \"[Person B] Write and execute negative functional test cases\".\n2. Perform action for AC: Verify the error message for each case. Record Actual Result and Status, with screenshots for failures..\n3. Capture response/UI state.",
+      "expectedResult": "Requirement satisfied without errors: Verify the error message for each case. Record Actual Result and Status, with screenshots for failures."
+    },
+    {
+      "tcId": "TC-SCRUM-9-02",
+      "jiraKey": "SCRUM-9",
+      "title": "Negative Validation: Invalid or missing inputs for [Person B] Write and execute negative functional test cases",
+      "category": "Negative",
+      "priority": "P1",
+      "testType": "Security",
+      "tags": "@regression",
+      "preconditions": "User is on the entry point for SCRUM-9.",
+      "steps": "1. Submit empty, malformed, or out-of-range inputs.\n2. Observe validation feedback and backend response.",
+      "expectedResult": "Clear validation error is displayed; invalid state is rejected safely (HTTP 400/422 or inline error)."
+    },
+    {
+      "tcId": "TC-SCRUM-9-03",
+      "jiraKey": "SCRUM-9",
+      "title": "Boundary & Edge Case: Limits, special characters, and idempotency for SCRUM-9",
+      "category": "Boundary",
+      "priority": "P2",
+      "testType": "Security",
+      "tags": "@regression",
+      "preconditions": "Standard test environment for SCRUM-9.",
+      "steps": "1. Test min/max field lengths, special/Unicode characters, and rapid double-submit.\n2. Verify no duplicate records or unhandled exceptions occur.",
+      "expectedResult": "Boundary values handled gracefully without crashes, truncation bugs, or duplicate submissions."
+    },
+    {
+      "tcId": "TC-SCRUM-9-04",
+      "jiraKey": "SCRUM-9",
+      "title": "Security & Authorization: Unauthorized access blocked for SCRUM-9",
+      "category": "Security",
+      "priority": "P0",
+      "testType": "Security",
+      "tags": "@smoke @regression",
+      "preconditions": "Unauthenticated or low-privilege session.",
+      "steps": "1. Attempt to access or mutate SCRUM-9 resource without valid role/token.\n2. Verify HTTP 401/403 and no sensitive data leakage.",
+      "expectedResult": "Access is denied cleanly with 401/403 and audit/error handling intact."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "jiraKey": "SCRUM-6",
+  "storySummary": "[QA] Login Module – Prepare and Execute Test Cases (AutomationExercise)",
+  "testCases": [
+    {
+      "tcId": "TC-SCRUM-6-01",
+      "jiraKey": "SCRUM-6",
+      "title": "Happy Path: [QA] Login Module – Prepare and Execute Test Cases (AutomationExercise)",
+      "category": "Positive",
+      "priority": "P2",
+      "testType": "API",
+      "tags": "@smoke @regression",
+      "preconditions": "Application is accessible and test data for SCRUM-6 exists.",
+      "steps": "1. Open feature for SCRUM-6.\n2. Execute primary workflow with valid inputs.\n3. Verify state persistence and UI/API response.",
+      "expectedResult": "[QA] Login Module – Prepare and Execute Test Cases (AutomationExercise) completes successfully with expected output."
+    },
+    {
+      "tcId": "TC-SCRUM-6-02",
+      "jiraKey": "SCRUM-6",
+      "title": "Negative Validation: Invalid or missing inputs for [QA] Login Module – Prepare and Execute Test Cases (AutomationExercise)",
+      "category": "Negative",
+      "priority": "P1",
+      "testType": "API",
+      "tags": "@regression",
+      "preconditions": "User is on the entry point for SCRUM-6.",
+      "steps": "1. Submit empty, malformed, or out-of-range inputs.\n2. Observe validation feedback and backend response.",
+      "expectedResult": "Clear validation error is displayed; invalid state is rejected safely (HTTP 400/422 or inline error)."
+    },
+    {
+      "tcId": "TC-SCRUM-6-03",
+      "jiraKey": "SCRUM-6",
+      "title": "Boundary & Edge Case: Limits, special characters, and idempotency for SCRUM-6",
+      "category": "Boundary",
+      "priority": "P2",
+      "testType": "API",
+      "tags": "@regression",
+      "preconditions": "Standard test environment for SCRUM-6.",
+      "steps": "1. Test min/max field lengths, special/Unicode characters, and rapid double-submit.\n2. Verify no duplicate records or unhandled exceptions occur.",
+      "expectedResult": "Boundary values handled gracefully without crashes, truncation bugs, or duplicate submissions."
+    },
+    {
+      "tcId": "TC-SCRUM-6-04",
+      "jiraKey": "SCRUM-6",
+      "title": "Security & Authorization: Unauthorized access blocked for SCRUM-6",
+      "category": "Security",
+      "priority": "P0",
+      "testType": "Security",
+      "tags": "@smoke @regression",
+      "preconditions": "Unauthenticated or low-privilege session.",
+      "steps": "1. Attempt to access or mutate SCRUM-6 resource without valid role/token.\n2. Verify HTTP 401/403 and no sensitive data leakage.",
+      "expectedResult": "Access is denied cleanly with 401/403 and audit/error handling intact."
+    }
+  ]
+}

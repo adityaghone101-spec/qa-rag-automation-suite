@@ -1,0 +1,30 @@
+{
+  "name": "qa-rag-playwright-framework",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript POM + Fixtures + Data-Driven + Ortoni/HTML/JSON reporting framework matching CHIP_Web_Automation",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:chromium": "playwright test --project=chromium",
+    "test:chrome": "playwright test --project=chrome",
+    "test:firefox": "playwright test --project=firefox",
+    "test:edge": "playwright test --project=msedge",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "report:ortoni": "ortoni-report show-report -d ortoni-report -f index.html",
+    "install:browsers": "playwright install chromium firefox webkit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.10.2",
+    "ortoni-report": "^4.10.1",
+    "typescript": "^5.7.2"
+  }
+}

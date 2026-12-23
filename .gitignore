@@ -1,0 +1,23 @@
+# Secrets & personal credentials (NEVER commit!)
+.env
+*.env.local
+
+# Local RAG DB, caches, reports & cloned repos
+.qa-rag/
+output/
+workspace-repo/
+generated-tests/
+
+# Machine-specific IDE MCP configs (each teammate runs `npm run init:ide`)
+.mcp.json
+.idea/
+configs/
+
+# Dependencies & Playwright artifacts
+node_modules/
+automation/node_modules/
+automation/test-results/
+automation/playwright-report/
+automation/ortoni-report/
+*.log
+.DS_Store

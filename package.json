@@ -1,0 +1,28 @@
+{
+  "name": "qa-rag-suite",
+  "version": "2.0.0",
+  "description": "Low-Token Local RAG + Jira + Excel Auto-Sync + Test Automation + RCA + CI/CD Suite",
+  "type": "module",
+  "bin": {
+    "qa-rag": "./bin/qa-rag.js"
+  },
+  "scripts": {
+    "bot": "node ./bin/qa-rag.js bot",
+    "suggest": "node ./bin/qa-rag.js suggest",
+    "init:ide": "node ./bin/qa-rag.js init",
+    "mcp": "node ./bin/qa-rag.js mcp",
+    "index": "node ./bin/qa-rag.js index",
+    "sync:git": "node ./bin/qa-rag.js sync-git",
+    "sync:jira": "node ./bin/qa-rag.js sync-jira",
+    "generate": "node ./bin/qa-rag.js generate-tests",
+    "run:qa": "node ./bin/qa-rag.js run",
+    "pipeline": "node ./bin/qa-rag.js pipeline",
+    "stats": "node ./bin/qa-rag.js stats",
+    "build:share": "node ./scripts/build-share-zip.js",
+    "test": "node --test ./test/qa-rag-suite.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,59 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "QA-RAG: Launch Setup & Workflow Bot Chatbox",
+      "type": "shell",
+      "command": "npm run bot",
+      "problemMatcher": []
+    },
+    {
+      "label": "QA-RAG: 0. Suggest Next Steps & Commands",
+      "type": "shell",
+      "command": "npm run suggest",
+      "problemMatcher": []
+    },
+    {
+      "label": "QA-RAG: 1. Sync Latest Git Repo",
+      "type": "shell",
+      "command": "npm run sync:git",
+      "problemMatcher": []
+    },
+    {
+      "label": "QA-RAG: 2. Index Workspace (Low-Token RAG)",
+      "type": "shell",
+      "command": "npm run index",
+      "problemMatcher": []
+    },
+    {
+      "label": "QA-RAG: 3. Sync Jira Stories to Excel (.xlsx)",
+      "type": "shell",
+      "command": "npm run sync:jira",
+      "problemMatcher": []
+    },
+    {
+      "label": "QA-RAG: 4. Generate Automated Tests",
+      "type": "shell",
+      "command": "npm run generate",
+      "problemMatcher": []
+    },
+    {
+      "label": "QA-RAG: 5. Execute Tests + Auto-Update Excel + RCA + Jira + Report",
+      "type": "shell",
+      "command": "npm run run:qa",
+      "problemMatcher": []
+    },
+    {
+      "label": "QA-RAG: Full End-to-End Pipeline",
+      "type": "shell",
+      "command": "npm run pipeline",
+      "problemMatcher": []
+    },
+    {
+      "label": "QA-RAG: Token Savings Stats",
+      "type": "shell",
+      "command": "npm run stats",
+      "problemMatcher": []
+    }
+  ]
+}

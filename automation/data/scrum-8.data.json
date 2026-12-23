@@ -1,0 +1,54 @@
+{
+  "jiraKey": "SCRUM-8",
+  "storySummary": "[Person A] Write and execute positive, UI and session test cases",
+  "testCases": [
+    {
+      "tcId": "TC-SCRUM-8-01",
+      "jiraKey": "SCRUM-8",
+      "title": "Happy Path: [Person A] Write and execute positive, UI and session test cases",
+      "category": "Positive",
+      "priority": "P2",
+      "testType": "Security",
+      "tags": "@smoke @regression",
+      "preconditions": "Application is accessible and test data for SCRUM-8 exists.",
+      "steps": "1. Open feature for SCRUM-8.\n2. Execute primary workflow with valid inputs.\n3. Verify state persistence and UI/API response.",
+      "expectedResult": "[Person A] Write and execute positive, UI and session test cases completes successfully with expected output."
+    },
+    {
+      "tcId": "TC-SCRUM-8-02",
+      "jiraKey": "SCRUM-8",
+      "title": "Negative Validation: Invalid or missing inputs for [Person A] Write and execute positive, UI and session test cases",
+      "category": "Negative",
+      "priority": "P1",
+      "testType": "Security",
+      "tags": "@regression",
+      "preconditions": "User is on the entry point for SCRUM-8.",
+      "steps": "1. Submit empty, malformed, or out-of-range inputs.\n2. Observe validation feedback and backend response.",
+      "expectedResult": "Clear validation error is displayed; invalid state is rejected safely (HTTP 400/422 or inline error)."
+    },
+    {
+      "tcId": "TC-SCRUM-8-03",
+      "jiraKey": "SCRUM-8",
+      "title": "Boundary & Edge Case: Limits, special characters, and idempotency for SCRUM-8",
+      "category": "Boundary",
+      "priority": "P2",
+      "testType": "Security",
+      "tags": "@regression",
+      "preconditions": "Standard test environment for SCRUM-8.",
+      "steps": "1. Test min/max field lengths, special/Unicode characters, and rapid double-submit.\n2. Verify no duplicate records or unhandled exceptions occur.",
+      "expectedResult": "Boundary values handled gracefully without crashes, truncation bugs, or duplicate submissions."
+    },
+    {
+      "tcId": "TC-SCRUM-8-04",
+      "jiraKey": "SCRUM-8",
+      "title": "Security & Authorization: Unauthorized access blocked for SCRUM-8",
+      "category": "Security",
+      "priority": "P0",
+      "testType": "Security",
+      "tags": "@smoke @regression",
+      "preconditions": "Unauthenticated or low-privilege session.",
+      "steps": "1. Attempt to access or mutate SCRUM-8 resource without valid role/token.\n2. Verify HTTP 401/403 and no sensitive data leakage.",
+      "expectedResult": "Access is denied cleanly with 401/403 and audit/error handling intact."
+    }
+  ]
+}
