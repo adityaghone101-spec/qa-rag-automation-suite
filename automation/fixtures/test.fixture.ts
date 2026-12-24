@@ -1,9 +1,11 @@
 import { expect, Page, test as base, TestInfo } from '@playwright/test';
 import { BasePage } from '../pages/BasePage';
+import { LoginPage } from '../pages/LoginPage';
 
 interface AppFixtures {
   _autoScreenshots: void;
   basePage: BasePage;
+  loginPage: LoginPage;
 }
 
 const STEP_SCREENSHOTS_ENABLED = (process.env.STEP_SCREENSHOTS ?? 'true').toLowerCase() !== 'false';
@@ -36,6 +38,9 @@ export const test = base.extend<AppFixtures>({
   ],
   basePage: async ({ page }, use) => {
     await use(new BasePage(page));
+  },
+  loginPage: async ({ page }, use) => {
+    await use(new LoginPage(page));
   },
 });
 

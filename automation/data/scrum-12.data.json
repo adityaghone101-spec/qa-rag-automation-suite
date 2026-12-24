@@ -1,0 +1,54 @@
+{
+  "jiraKey": "SCRUM-12",
+  "storySummary": "[Person A + B] Log defects, merge results and complete summary sheet",
+  "testCases": [
+    {
+      "tcId": "TC-SCRUM-12-01",
+      "jiraKey": "SCRUM-12",
+      "title": "Happy Path: [Person A + B] Log defects, merge results and complete summary sheet",
+      "category": "Positive",
+      "priority": "P2",
+      "testType": "Security",
+      "tags": "@smoke @regression",
+      "preconditions": "Application is accessible and test data for SCRUM-12 exists.",
+      "steps": "1. Open feature for SCRUM-12.\n2. Execute primary workflow with valid inputs.\n3. Verify state persistence and UI/API response.",
+      "expectedResult": "[Person A + B] Log defects, merge results and complete summary sheet completes successfully with expected output."
+    },
+    {
+      "tcId": "TC-SCRUM-12-02",
+      "jiraKey": "SCRUM-12",
+      "title": "Negative Validation: Invalid or missing inputs for [Person A + B] Log defects, merge results and complete summary sheet",
+      "category": "Negative",
+      "priority": "P1",
+      "testType": "Security",
+      "tags": "@regression",
+      "preconditions": "User is on the entry point for SCRUM-12.",
+      "steps": "1. Submit empty, malformed, or out-of-range inputs.\n2. Observe validation feedback and backend response.",
+      "expectedResult": "Clear validation error is displayed; invalid state is rejected safely (HTTP 400/422 or inline error)."
+    },
+    {
+      "tcId": "TC-SCRUM-12-03",
+      "jiraKey": "SCRUM-12",
+      "title": "Boundary & Edge Case: Limits, special characters, and idempotency for SCRUM-12",
+      "category": "Boundary",
+      "priority": "P2",
+      "testType": "Security",
+      "tags": "@regression",
+      "preconditions": "Standard test environment for SCRUM-12.",
+      "steps": "1. Test min/max field lengths, special/Unicode characters, and rapid double-submit.\n2. Verify no duplicate records or unhandled exceptions occur.",
+      "expectedResult": "Boundary values handled gracefully without crashes, truncation bugs, or duplicate submissions."
+    },
+    {
+      "tcId": "TC-SCRUM-12-04",
+      "jiraKey": "SCRUM-12",
+      "title": "Security & Authorization: Unauthorized access blocked for SCRUM-12",
+      "category": "Security",
+      "priority": "P0",
+      "testType": "Security",
+      "tags": "@smoke @regression",
+      "preconditions": "Unauthenticated or low-privilege session.",
+      "steps": "1. Attempt to access or mutate SCRUM-12 resource without valid role/token.\n2. Verify HTTP 401/403 and no sensitive data leakage.",
+      "expectedResult": "Access is denied cleanly with 401/403 and audit/error handling intact."
+    }
+  ]
+}
