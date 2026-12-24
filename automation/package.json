@@ -8,14 +8,18 @@
     "test": "playwright test",
     "test:smoke": "playwright test --grep @smoke",
     "test:regression": "playwright test --grep @regression",
+    "test:regression:headed": "playwright test --grep @regression --headed",
+    "test:all": "playwright test --project=chromium --project=firefox --project=webkit",
     "test:chromium": "playwright test --project=chromium",
     "test:chrome": "playwright test --project=chrome",
     "test:firefox": "playwright test --project=firefox",
+    "test:safari": "playwright test --project=webkit",
     "test:edge": "playwright test --project=msedge",
     "test:headed": "playwright test --headed",
     "test:ui": "playwright test --ui",
     "report": "playwright show-report",
     "report:ortoni": "ortoni-report show-report -d ortoni-report -f index.html",
+    "report:summary": "node scripts/summarize-results.mjs",
     "install:browsers": "playwright install chromium firefox webkit"
   },
   "dependencies": {

@@ -1,7 +1,6 @@
 import { Page } from '@playwright/test';
 import { BasePage } from './BasePage';
-// RAG Context: test/qa-rag-suite.test.js (L22-L40)
-// RAG Context: src/bot-brain.js (L497-L512)
+
 
 /**
  * Page Object for SCRUM-7: [Person A] Analyse login page, create Excel template and set up test account

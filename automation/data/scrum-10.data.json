@@ -1,0 +1,42 @@
+{
+  "jiraKey": "SCRUM-10",
+  "storySummary": "[Person B] Write and execute security (SQLi, XSS) and long-input test cases",
+  "testCases": [
+    {
+      "tcId": "TC-SCRUM-10-01",
+      "jiraKey": "SCRUM-10",
+      "title": "Happy Path: [Person B] Write and execute security (SQLi, XSS) and long-input test cases",
+      "category": "Positive",
+      "priority": "P2",
+      "testType": "API",
+      "tags": "@smoke @regression",
+      "preconditions": "Application is accessible and test data for SCRUM-10 exists.",
+      "steps": "1. Open feature for SCRUM-10.\n2. Execute primary workflow with valid inputs.\n3. Verify state persistence and UI/API response.",
+      "expectedResult": "[Person B] Write and execute security (SQLi, XSS) and long-input test cases completes successfully with expected output."
+    },
+    {
+      "tcId": "TC-SCRUM-10-02",
+      "jiraKey": "SCRUM-10",
+      "title": "Negative Validation: Invalid or missing inputs for [Person B] Write and execute security (SQLi, XSS) and long-input test cases",
+      "category": "Negative",
+      "priority": "P1",
+      "testType": "API",
+      "tags": "@regression",
+      "preconditions": "User is on the entry point for SCRUM-10.",
+      "steps": "1. Submit empty, malformed, or out-of-range inputs.\n2. Observe validation feedback and backend response.",
+      "expectedResult": "Clear validation error is displayed; invalid state is rejected safely (HTTP 400/422 or inline error)."
+    },
+    {
+      "tcId": "TC-SCRUM-10-03",
+      "jiraKey": "SCRUM-10",
+      "title": "Boundary & Edge Case: Limits, special characters, and idempotency for SCRUM-10",
+      "category": "Boundary",
+      "priority": "P2",
+      "testType": "API",
+      "tags": "@regression",
+      "preconditions": "Standard test environment for SCRUM-10.",
+      "steps": "1. Test min/max field lengths, special/Unicode characters, and rapid double-submit.\n2. Verify no duplicate records or unhandled exceptions occur.",
+      "expectedResult": "Boundary values handled gracefully without crashes, truncation bugs, or duplicate submissions."
+    }
+  ]
+}

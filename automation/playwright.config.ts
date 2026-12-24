@@ -36,7 +36,10 @@ function hasExplicitProjectFlag(cliArgs: readonly string[]): boolean {
 }
 
 function buildProjects(): PlaywrightTestProject[] {
-  if (hasExplicitProjectFlag(process.argv)) return Object.values(browserProjects);
+  if (hasExplicitProjectFlag(process.argv) || process.env.__PW_EXPLICIT_PROJECT === '1') {
+    process.env.__PW_EXPLICIT_PROJECT = '1';
+    return Object.values(browserProjects);
+  }
   if (browserConfig.browserName === 'all') {
     return [browserProjects.chromium, browserProjects.firefox, browserProjects.webkit];
   }

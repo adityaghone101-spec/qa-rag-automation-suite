@@ -1,3 +1,9 @@
+import dotenv from 'dotenv';
+import path from 'path';
+
+dotenv.config({ path: path.resolve(process.cwd(), '../.env') });
+dotenv.config({ path: path.resolve(process.cwd(), '.env') });
+
 export type SingleBrowser = 'chromium' | 'firefox' | 'webkit' | 'chrome' | 'msedge';
 export type BrowserOption = SingleBrowser | 'all';
 
@@ -24,6 +30,6 @@ function resolveBrowserName(defaultBrowser: BrowserOption): BrowserOption {
 export const browserConfig = {
   browserName: resolveBrowserName('chrome'),
   headless: envHeadless !== undefined ? envHeadless === 'true' : process.env.CI === 'true',
-  slowMo: envSlowMo !== undefined && envSlowMo !== '' ? Number(envSlowMo) : 300,
+  slowMo: envSlowMo !== undefined && envSlowMo !== '' ? Number(envSlowMo) : 500,
   highlight: envHighlight !== undefined ? envHighlight === 'true' : true,
 } as const;

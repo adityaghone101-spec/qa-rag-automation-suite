@@ -3,10 +3,10 @@ import { BasePage } from './BasePage';
 
 
 /**
- * Page Object for UNLINKED: 
+ * Page Object for SCRUM-12: [Person A + B] Log defects, merge results and complete summary sheet
  * Add your stable data-testid / role locators and page actions here.
  */
-export class UnlinkedPage extends BasePage {
+export class Scrum12Page extends BasePage {
   constructor(page: Page) {
     super(page);
   }
